@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<!--
+Ag Association Management, Inc., Kennewick WA. Spec demo by Foresight Productions.
+Idea: sixteen grower groups turn around one office. The page opens as sixteen rings, one per group, in the color of what each one grows. Then the rings fall into line.
+Motion verb: line up. The rings turn at their own speeds, slow, agree, and open out into sixteen straight rows, a client list you can read top to bottom.
+Signature moment: the circle unrolls. Every name straightens at once.
+Material: no photo of theirs is large enough to lead with, so the client list itself is the picture. The circle is the shape of a field under a pivot. Mona Sans, deep field green, one color per crop.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ag Association Management | Kennewick, Washington</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="description" content="Association management for grower groups: administration, communication, conventions and legislative support for sixteen groups, from one office in Kennewick. Call 509-585-5460.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0c2a1c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ag Association Management, Inc.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://foresight-productions.github.io/fp-demo-agmgt/">
+<meta property="og:title" content="Ag Association Management | Kennewick, Washington">
+<meta property="og:description" content="Association management for grower groups: administration, communication, conventions and legislative support for sixteen groups, from one office in Kennewick. Call 509-585-5460.">
+<meta property="og:image" content="https://foresight-productions.github.io/fp-demo-agmgt/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sixteen colored rings, each carrying the name of a grower group, turning around the words One office for sixteen grower groups">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ag Association Management | Kennewick, Washington">
+<meta name="twitter:description" content="Association management for grower groups: administration, communication, conventions and legislative support for sixteen groups, from one office in Kennewick. Call 509-585-5460.">
+<meta name="twitter:image" content="https://foresight-productions.github.io/fp-demo-agmgt/assets/og.jpg">
+<link rel="preload" href="assets/mona.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Ag Association Management, Inc.", "url": "https://www.agmgt.com/", "telephone": "+1-509-585-5460", "faxNumber": "+1-509-585-2671", "email": "agmgt@agmgt.com", "foundingDate": "2000", "address": {"@type": "PostalAddress", "streetAddress": "6601 W Deschutes Ave., Suite C-2", "addressLocality": "Kennewick", "addressRegion": "WA", "postalCode": "99336", "addressCountry": "US"}, "sameAs": ["https://www.facebook.com/Ag-Association-Management-600521776717789/"]}</script>
+<script>document.documentElement.className=matchMedia('(prefers-reduced-motion:reduce)').matches?'js':'js cine'</script>
+<style>
+@font-face{font-family:Mona;font-weight:300 900;font-display:swap;src:url(assets/mona.woff2) format('woff2')}
+@font-face{font-family:Mf;src:local('Arial Bold'),local('Arial');size-adjust:101%}
+:root{--ink:oklch(.255 .05 160);--ink2:oklch(.33 .06 160);--paper:oklch(.965 .018 100);--hay:oklch(.85 .125 90);--oil:oklch(.91 .18 102);--mint:oklch(.84 .105 168);--pad:clamp(20px,4vw,72px);--nav:62px;--bh:0px}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased}img{display:block;max-width:none}h1,h2,h3,p,ul,ol,dl,dd,dt,figure,blockquote,fieldset{margin:0;padding:0;border:0;min-width:0}ul,ol{list-style:none}a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1.5px}button,input,textarea,select{font:inherit;color:inherit}button{cursor:pointer}h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+.nb{white-space:nowrap}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}
+.skip{position:absolute;left:12px;top:-90px;z-index:99;padding:.8rem 1.2rem}.skip:focus{top:12px}
+.nav-toggle{display:none}.bar{display:none}
+@media (max-width:768px){
+.nav-toggle{display:inline-grid;place-items:center;width:48px;height:48px;padding:0;margin-right:-10px;border:0;background:none;position:relative;z-index:70}.nav-toggle span{grid-area:1/1;width:28px;height:3px;background:currentColor;transition:transform .35s cubic-bezier(.2,.75,.2,1)}.nav-toggle span:first-child{transform:translateY(-5px)}.nav-toggle span:last-child{transform:translateY(5px)}#nav.open .nav-toggle span:first-child{transform:rotate(45deg)}#nav.open .nav-toggle span:last-child{transform:rotate(-45deg)}
+#nav .brand{position:relative;z-index:70}#nav .nav-links{position:fixed;inset:0;z-index:60;display:none;flex-direction:column;align-items:flex-start;justify-content:center;gap:.2rem;padding:6rem 22px 3rem;overflow-y:auto}#nav.open .nav-links{display:flex}
+.bar{position:fixed;z-index:40;left:0;right:0;bottom:0;display:grid;grid-template-columns:1.3fr 1fr;padding-bottom:env(safe-area-inset-bottom);transition:transform .4s cubic-bezier(.2,.75,.2,1),visibility .4s}.bar a{display:flex;align-items:center;justify-content:center;min-height:58px;font-weight:700;font-size:1.06rem;text-decoration:none;white-space:nowrap}html:not(.js) .bar{position:static}.js .bar.off{transform:translateY(110%);visibility:hidden}}
+body{font:450 1.08rem/1.52 Mona,Mf,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-weight:750;line-height:1;letter-spacing:-.035em}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 3px var(--paper)}::selection{background:var(--oil);color:var(--ink)}.skip{background:var(--oil)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.35rem 1.5rem;border:0;border-radius:999px;background:var(--oil);color:var(--ink);font-weight:700;font-size:1.05rem;line-height:1.1;text-decoration:none;transition:background .2s,color .2s}.btn:hover{background:var(--paper)}.btn.d{background:var(--ink);color:var(--paper)}.btn.d:hover{background:var(--ink2)}
+#nav{position:fixed;left:0;right:0;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1.4rem;height:var(--nav);padding:0 var(--pad);background:var(--ink);color:var(--paper)}
+.brand{font-weight:750;font-size:1.13rem;letter-spacing:-.025em;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:1.7rem}.nav-links a{display:inline-flex;align-items:center;min-height:44px;font-weight:550;text-decoration:none;white-space:nowrap}.nav-links a:hover{text-decoration:underline}.nav-links .tel{color:var(--oil);font-weight:700}
+/* sixteen groups */
+.ride{position:relative;background:var(--ink)}.cine .ride{height:310svh}.stage{padding-top:var(--nav);background:var(--ink)}.cine .stage{position:sticky;top:0;height:100svh;min-height:520px;padding-bottom:var(--bh);overflow:hidden;overflow:clip}
+.view{position:relative}.cine .view{height:100%}
+.hub{color:var(--paper);text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:3rem 20px}.hub h1{font-size:clamp(2.4rem,4.1vw,4.2rem);max-width:8.6em}.hub p{margin-top:.8rem;max-width:20em;font-size:1.06rem;line-height:1.35}.hub .btn{margin-top:1.1rem}
+.cine .hub{position:absolute;z-index:3;left:50%;top:50%;width:var(--d);height:var(--d);margin:calc(var(--d)/-2) 0 0 calc(var(--d)/-2);padding:0;will-change:transform}
+.rows{display:flex;flex-direction:column}.cine .rows{height:100%}.rows li{flex:1 1 0;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 var(--pad);background:var(--c);color:var(--ink);font-weight:700;font-size:clamp(1.02rem,2.15vw,1.95rem);line-height:1;letter-spacing:-.025em;white-space:nowrap}.cine .rows li{min-height:0}.rows .l{color:var(--paper)}.rows b{font-weight:500}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2}html:not(.cine) canvas{display:none}
+/* the motion */
+h2{font-size:clamp(2.7rem,6vw,6.4rem)}
+.mo{background:var(--paper);padding:clamp(3.2rem,9svh,6rem) var(--pad)}.mo .hd{display:grid;grid-template-columns:1.25fr 1fr;gap:1rem 5vw;align-items:end}.mo .hd p{max-width:31em}
+.jobs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem 2.2vw;margin-top:clamp(1.6rem,4.5svh,2.8rem)}.jobs h3{font-size:1.4rem;line-height:1.05;letter-spacing:-.025em;min-height:2.1em;display:flex;align-items:end}.jobs fieldset{border:0;padding:0;margin:0;min-width:0}.jobs legend{padding:0;width:100%}.jobs label{display:flex;align-items:center;gap:.75rem;min-height:48px;border-top:1.5px solid var(--ink);font-weight:550;line-height:1.2;padding:.35rem 0;cursor:pointer}.jobs label:first-of-type{margin-top:.6rem}
+.jobs input{appearance:none;-webkit-appearance:none;margin:0;flex:none;width:44px;height:44px;border-radius:50%;border:0;background:radial-gradient(circle,var(--paper) 0 8px,var(--ink) 8.6px 10px,transparent 10.6px);cursor:pointer}.jobs input:checked{background:radial-gradient(circle,var(--ink) 0 11px,transparent 11.6px)}.jobs label:hover{text-decoration:underline;text-underline-offset:.2em}
+.min{margin-top:clamp(1.6rem,4.5svh,2.6rem);background:var(--mint);border-radius:26px;padding:clamp(1.3rem,2.6vw,2.6rem);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.2rem 4vw;align-items:end}.min h3{font-size:1.2rem;letter-spacing:-.02em}.min p{margin-top:.5rem;font-size:clamp(1.35rem,2.15vw,2.2rem);line-height:1.2;font-weight:650;letter-spacing:-.025em;max-width:32em}
+/* shows */
+.shows{background:var(--hay);padding:clamp(3.2rem,9svh,6rem) var(--pad);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:1.6rem 6vw;align-items:end}.shows p{max-width:32em}.shows p+p{margin-top:.8rem}
+/* people */
+.ppl{background:var(--ink);color:var(--paper);padding:clamp(3.2rem,9svh,6rem) var(--pad)}.ppl blockquote{margin:0;max-width:24em;font-weight:700;font-size:clamp(1.75rem,3.5vw,3.7rem);line-height:1.07;letter-spacing:-.035em;text-wrap:balance}.ppl cite{display:block;font-style:normal;margin-top:1rem}
+.ppl ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1.4rem 1.6vw;margin-top:clamp(2.2rem,6svh,4rem)}.ppl .im{width:166px;height:166px;border-radius:50%;background:var(--c);overflow:hidden;display:grid;justify-items:center;align-items:start}.ppl .im img{width:169px;height:auto;margin-top:9px}.ppl h3{font-size:1.3rem;letter-spacing:-.025em;margin-top:.9rem}.ppl li p{font-size:1rem;line-height:1.4;margin-top:.3rem;max-width:17em}
+/* contact */
+.go{background:var(--oil);padding:clamp(3.2rem,9svh,6rem) var(--pad) clamp(3rem,8svh,5rem);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,520px);gap:2.2rem 6vw;align-items:end}.go .num{display:flex;align-items:center;min-height:60px;width:max-content;max-width:100%;margin:.7rem 0;font-weight:750;letter-spacing:-.05em;font-size:clamp(3rem,7vw,7.6rem);line-height:1;text-decoration:none;white-space:nowrap}.go .num:hover{text-decoration:underline}.go p a{display:inline-flex;align-items:center;min-height:44px}
+form.f{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.f .w,.f .btn,.f .note{grid-column:1/-1}.f label{font-weight:650}.f input,.f textarea{display:block;width:100%;margin-top:.3rem;min-height:52px;padding:.65rem 1rem;border:2px solid var(--ink);border-radius:16px;background:var(--paper);color:var(--ink);font-size:1.05rem}.f textarea{min-height:124px;resize:vertical}.note:empty{display:none}.note{font-weight:650}
+.foot{background:var(--ink);color:var(--paper);display:flex;flex-wrap:wrap;gap:.4rem 2rem;justify-content:space-between;align-items:center;padding:1.3rem var(--pad)}.foot a{display:inline-flex;align-items:center;min-height:44px}
+.bar{background:var(--ink);color:var(--paper)}.bar a:first-child{background:var(--oil);color:var(--ink)}
+@media (max-width:1100px){.jobs{grid-template-columns:1fr 1fr}.jobs h3{min-height:0}.ppl ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:1000px){.mo .hd,.shows,.go{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:960px) and (min-width:769px){.nav-links{gap:1.1rem}.nav-links a:nth-child(2){display:none}}
+@media (max-width:768px){:root{--bh:58px}#nav .nav-links{background:var(--ink)}.nav-links a{min-height:58px;font:750 2.1rem/1 Mona,Mf,sans-serif}}
+@media (max-width:600px){.rows li{font-size:min(4.05vw,1.1rem);padding:0 16px}.rows b{display:none}.hub h1{font-size:8.6vw}.hub p{font-size:1rem;max-width:16.5em;margin-top:.55rem}.hub .btn{margin-top:.75rem;min-height:48px}h2{font-size:11.6vw}.jobs{grid-template-columns:minmax(0,1fr);gap:1.3rem}.jobs label{min-height:46px;padding:.05rem 0}.min{grid-template-columns:minmax(0,1fr);margin-left:-8px;margin-right:-8px}.ppl ul{grid-template-columns:minmax(0,1fr);gap:1rem}.ppl li{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:1rem;align-items:center}.ppl .im{width:112px;height:112px}.ppl .im img{width:115px;margin-top:6px}.ppl h3{margin-top:0}.go .num{font-size:12.7vw}form.f{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#motion">Skip to services</a>
+<nav id="nav" aria-label="Main"><a class="brand" href="#top">Ag Association Management</a><div class="nav-links" id="menu"><a href="#motion">What we take on</a><a href="#shows">Shows</a><a href="#people">People</a><a class="tel" href="tel:+15095855460">509-585-5460</a></div><button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></nav>
+<main>
+<section class="ride" id="top" aria-label="Ag Association Management"><div class="stage"><div class="view">
+<div class="hub"><h1>One office for sixteen grower groups.</h1><p>From mint to salmon. Is yours next?</p><a class="btn" href="#motion">Ask for a proposal</a></div>
+<ol class="rows" aria-label="The sixteen groups we manage"><li style="--c:oklch(.84 .105 168)">Far West Spearmint Administrative Committee<b>Mint</b></li><li class=l style="--c:oklch(.56 .19 27)">International Fruit Tree Association<b>Tree fruit</b></li><li style="--c:oklch(.85 .125 90)">Washington State Hay Growers Association<b>Hay</b></li><li style="--c:oklch(.74 .165 135)">Pacific Northwest Vegetable Association<b>Vegetables</b></li><li class=l style="--c:oklch(.5 .15 295)">Western Alfalfa Seed Growers Association<b>Alfalfa seed</b></li><li style="--c:oklch(.78 .125 165)">Washington Mint Growers Association<b>Mint</b></li><li style="--c:oklch(.72 .13 163)">Washington Mint Commission<b>Mint</b></li><li class=l style="--c:oklch(.44 .145 293)">Washington Alfalfa Seed Commission<b>Alfalfa seed</b></li><li style="--c:oklch(.78 .07 70)">Pacific Northwest Direct Seed Association<b>Direct seed</b></li><li class=l style="--c:oklch(.45 .115 147)">Washington Turfgrass Seed Commission<b>Turfgrass seed</b></li><li style="--c:oklch(.91 .18 102)">Washington Oilseeds Commission<b>Oilseeds</b></li><li class=l style="--c:oklch(.38 .13 320)">Washington State Grape Society<b>Grapes</b></li><li style="--c:oklch(.945 .03 88)">Columbia Basin Onion Research Committee<b>Onions</b></li><li style="--c:oklch(.88 .075 78)">Walla Walla Sweet Onion Marketing Order<b>Onions</b></li><li style="--c:oklch(.76 .13 40)">Puget Sound Salmon Commission<b>Salmon</b></li><li style="--c:oklch(.69 .15 36)">Puget Sound Harvesters Association<b>Salmon</b></li></ol><canvas aria-hidden="true"></canvas>
+</div></div></section>
+
+<section class="mo" id="motion" aria-labelledby="mh"><div class="hd"><h2 id="mh">What should your board hand off?</h2><p>Tick what you want off your plate. We write the motion, so you can read it at your next meeting.</p></div>
+<div class="jobs"><fieldset><legend><h3>Administration</h3></legend><label><input type="checkbox" data-j="organizing and attending our meetings">Meetings, organized and attended</label><label><input type="checkbox" data-j="our membership, lists and directories">Members, lists and directories</label><label><input type="checkbox" data-j="accounting and financial services">Accounting and financial services</label></fieldset><fieldset><legend><h3>Communication</h3></legend><label><input type="checkbox" data-j="our website">Website</label><label><input type="checkbox" data-j="newsletters and e-blasts">Newsletters and e-blasts</label><label><input type="checkbox" data-j="social media">Social media</label><label><input type="checkbox" data-j="market promotion">Market promotion</label></fieldset><fieldset><legend><h3>Conventions and events</h3></legend><label><input type="checkbox" data-j="convention programs and speakers">Program and speakers</label><label><input type="checkbox" data-j="event contracts and registration">Contracts and registration</label><label><input type="checkbox" data-j="field days and grower meetings">Field days and grower meetings</label></fieldset><fieldset><legend><h3>Legislation and outreach</h3></legend><label><input type="checkbox" data-j="legislative support">Legislative support</label><label><input type="checkbox" data-j="representing us in the media">A voice in the media</label><label><input type="checkbox" data-j="ag education events">Ag education events</label></fieldset></div>
+<div class="min"><div><h3>Your motion</h3><p id="say" aria-live="polite">“I move that we ask Ag Association Management for a service proposal.”</p></div><a class="btn d" id="ask" href="#go">Ask for a proposal</a></div></section>
+
+<section class="shows" id="shows" aria-labelledby="sh"><h2 id="sh">Six shows a year.</h2><div><p>Conventions, trade shows and field days, from the program and the keynote speakers to contract negotiations, registration and running it on the day.</p><p>One of our groups, the Washington State Hay Growers Association, hosts the Northwest Hay Expo every year in Kennewick.</p></div></section>
+
+<section class="ppl" id="people" aria-label="The people"><blockquote>“It was a great day for me as a director in these organizations when we hired Ag Association Management.”<cite style="font-size:1.08rem;font-weight:450;letter-spacing:0;line-height:1.5">Grower, Washington Alfalfa Seed Commission and NAFA</cite></blockquote><ul><li><div class="im" style="--c:oklch(.85 .125 90)"><img src="assets/shane.webp" width="226" height="246" loading="lazy" decoding="async" alt="Shane Johnson"></div><div><h3>Shane Johnson</h3><p>President and owner. In production ag since childhood, and in association management for over ten years.</p></div></li><li><div class="im" style="--c:oklch(.84 .105 168)"><img src="assets/megan.webp" width="188" height="284" loading="lazy" decoding="async" alt="Megan Johnson"></div><div><h3>Megan Johnson</h3><p>Vice president. Newsletters, social media, blogs and podcasting.</p></div></li><li><div class="im" style="--c:oklch(.76 .13 40)"><img src="assets/sheri.webp" width="169" height="267" loading="lazy" decoding="async" alt="Sheri Nolan"></div><div><h3>Sheri Nolan</h3><p>Account manager. Over 25 years in agricultural association management.</p></div></li><li><div class="im" style="--c:oklch(.74 .165 135)"><img src="assets/kim.webp" width="190" height="277" loading="lazy" decoding="async" alt="Kim Brunson"></div><div><h3>Kim Brunson</h3><p>Event sponsors, bookkeeping and accounting. From a farming family.</p></div></li><li><div class="im" style="--c:oklch(.91 .18 102)"><img src="assets/bethany.webp" width="195" height="219" loading="lazy" decoding="async" alt="Bethany Jones"></div><div><h3>Bethany Jones</h3><p>Executive support. Writes and edits several newsletters.</p></div></li></ul></section>
+
+<section class="go" id="go" aria-labelledby="gh"><div><h2 id="gh">All in favor?</h2><a class="num" href="tel:+15095855460">509-585-5460</a><p><a href="mailto:agmgt@agmgt.com">agmgt@agmgt.com</a></p><p><a href="https://www.google.com/maps/search/?api=1&amp;query=6601+W+Deschutes+Ave+Suite+C-2+Kennewick+WA+99336">6601 W Deschutes Ave., Suite C-2, Kennewick, WA 99336</a></p><p>Founded in 2000. Clients throughout Washington, the Pacific Northwest and nationally.</p></div>
+<form class="f" novalidate><label>Name<input name="name" autocomplete="name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label><label class="w">Your group, and what it needs<textarea name="msg" rows="4"></textarea></label><button class="btn d" type="submit">Ask for a proposal</button><p class="note" role="status"></p></form></section>
+</main>
+<div class="bar"><a href="tel:+15095855460">Call 509-585-5460</a><a href="#motion">What we do</a></div>
+<footer class="foot"><span>Ag Association Management, Inc., Kennewick, Washington</span><a href="https://www.facebook.com/Ag-Association-Management-600521776717789/">Facebook</a><a href="#top">Turn it again</a></footer>
+<script defer src="assets/lib/gsap.min.js"></script><script defer src="assets/lib/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+/* the bar is there from the start, because the first screen is one big picture */
+window.barAt=function(){return-1};
+var d=document,R=d.documentElement,W=window,$=function(s,r){return(r||d).querySelector(s)},$$=function(s,r){return[].slice.call((r||d).querySelectorAll(s))};
+var n=$('#nav'),t=$('.nav-toggle');function menu(o){n.classList.toggle('open',o);t.setAttribute('aria-expanded',o);t.setAttribute('aria-label',o?'Close menu':'Open menu');d.body.style.overflow=o?'hidden':''}
+t.addEventListener('click',function(){menu(!n.classList.contains('open'))});$$('.nav-links a').forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+d.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){menu(false);t.focus()}});addEventListener('resize',function(){if(innerWidth>768&&n.classList.contains('open'))menu(false)});
+$('form.f').addEventListener('submit',function(e){e.preventDefault();$('.note').textContent='This is a preview, so the form is not connected yet. Call 509-585-5460.'});
+/* a choice above fills in the first line of the form, never over what someone typed */
+var mt=$('form.f textarea');function fill(m){if(!mt.value||mt._own){mt.value=m;mt._own=1}}$$('[data-m]').forEach(function(a){a.addEventListener('click',function(){fill(a.dataset.m)})});mt.addEventListener('input',function(){mt._own=0});
+/* the call bar waits for the first scroll and steps aside for the form */
+var cb=$('.bar'),ft=$('form.f');function calls(){cb.classList.toggle('off',scrollY<(W.barAt?W.barAt():innerHeight*.6)||ft.getBoundingClientRect().top<innerHeight*.8)}addEventListener('scroll',calls,{passive:true});calls();
+addEventListener('scroll',function(){$$('img[loading=lazy]').forEach(function(i){i.loading='eager'})},{once:true,passive:true});
+
+var ln='',ck=$$('.jobs input');function say(){var L=ck.filter(function(c){return c.checked}).map(function(c){return c.dataset.j}),w=L.length>2?L.slice(0,-1).join(', ')+', and '+L[L.length-1]:L.join(' and ');
+ $('#say').textContent='“I move that we ask Ag Association Management for a service proposal'+(L.length?' covering '+w:'')+'.”';ln='Our group is ___. We would like a service proposal'+(L.length?' covering '+w:'')+'.'}
+ck.forEach(function(c){c.checked=false;c.addEventListener('change',say)});say();$('#ask').addEventListener('click',function(){fill(ln)});
+
+if(!R.classList.contains('cine'))return;
+var cv=$('canvas'),vw=$('.view'),hub=$('.hub'),li=$$('.rows li'),G=cv.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'low-power'});
+function still(){R.classList.remove('cine');hub.style.transform='';if(W.ScrollTrigger)ScrollTrigger.getAll().forEach(function(s){s.kill()});G=null}
+if(!G){still();return}
+var U={},X,Y,run=0,seen=true,ok=false,st={p:0,i:0},g={},VS=`#version 300 es
+in vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`,FS=`#version 300 es
+precision highp float;precision highp int;uniform vec2 R;uniform float px,W,e,rb,yb,th,tw,fs,sheen,H;uniform vec3 C[16],K[16];uniform float ws[16],ph[16],nn[16],cw[16];uniform vec3 ink;uniform vec2 at;uniform sampler2D A;out vec4 o;
+void main(){vec2 c=vec2(gl_FragCoord.x,R.y-gl_FragCoord.y)/px;float x=c.x-W*.5,y=yb-c.y;
+/* how far this point is above the inner edge of the rings. Written so it stays exact when the circle is nearly a straight line */
+float q=sqrt(x*x+(rb+y)*(rb+y)),d=(x*x+y*y+2.*rb*y)/(q+rb),a=atan(x,rb+y);
+float f=d/th,aa=fwidth(d)/th;vec3 col=ink;
+if(f>-aa&&f<16.){int k=int(clamp(floor(f),0.,15.));int i=15-k;float v=fract(max(f,0.)),rm=rb+(float(k)+.5)*th;
+vec3 bg=C[i];
+/* the sprinkler arm: a sheen that trails behind it, gone once the rings are straight */
+float g=fract((a-sheen-float(i)*.05)/6.28318);bg*=1.+.13*pow(g,5.)*(1.-e)-.05*(1.-e);bg*=1.-.035*smoothstep(.3,.7,abs(fract(v*5.)-.5)*2.)*(1.-e*.999);
+float s=a*rm-ph[i]*rm,per=6.28318*rm/nn[i],m=floor(s/per+.5);s-=m*per;
+float w=ws[i]*fs,u=s+w*.5,h=at.y*fs,t=(.5-v)*th+h*.5,cov=0.;
+vec2 gx=vec2(dFdx(c.x),0.)/fs/at,gy=vec2(0.,1./px)/fs/at/16.;
+vec2 du=vec2(1./px/fs/at.x,0.),dv=vec2(0.,1./px/fs/at.y/16.);
+if(u>0.&&u<w&&t>0.&&t<h)cov=textureGrad(A,vec2(u/fs/at.x,(float(i)+t/h)/16.),du,dv).r*(m==0.?1.:1.-smoothstep(.1,.45,e));
+/* what they grow, at the right edge, once the rows are level */
+float u2=c.x-(W-tw-cw[i]*fs);if(cw[i]>0.&&e>.9&&u2>0.&&u2<cw[i]*fs&&t>0.&&t<h)cov=max(cov,textureGrad(A,vec2((u2/fs+at.x-cw[i]-2.)/at.x,(float(i)+t/h)/16.),du,dv).r*smoothstep(.93,1.,e));
+bg=mix(bg,K[i],cov);col=mix(ink,bg,smoothstep(-aa,aa,f));
+float ed=min(v,1.-v)*th;col*=1.-.0*ed;}
+o=vec4(col,1.);}`;
+function sh(k,x){var s=G.createShader(k);G.shaderSource(s,x);G.compileShader(s);return s}
+var P=G.createProgram();G.attachShader(P,sh(G.VERTEX_SHADER,VS));G.attachShader(P,sh(G.FRAGMENT_SHADER,FS));G.linkProgram(P);if(!G.getProgramParameter(P,G.LINK_STATUS)){still();return}G.useProgram(P);
+'R,px,W,e,rb,yb,th,tw,fs,sheen,H,C,K,ws,ph,nn,cw,ink,at,A'.split(',').forEach(function(k){U[k]=G.getUniformLocation(P,k)});
+G.bindBuffer(G.ARRAY_BUFFER,G.createBuffer());G.bufferData(G.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),G.STATIC_DRAW);var al=G.getAttribLocation(P,'a');G.enableVertexAttribArray(al);G.vertexAttribPointer(al,2,G.FLOAT,false,0,0);
+G.activeTexture(G.TEXTURE0);G.bindTexture(G.TEXTURE_2D,G.createTexture());G.texParameteri(G.TEXTURE_2D,G.TEXTURE_MIN_FILTER,G.LINEAR_MIPMAP_LINEAR);G.texParameteri(G.TEXTURE_2D,G.TEXTURE_MAG_FILTER,G.LINEAR);G.texParameteri(G.TEXTURE_2D,G.TEXTURE_WRAP_S,G.CLAMP_TO_EDGE);G.texParameteri(G.TEXTURE_2D,G.TEXTURE_WRAP_T,G.CLAMP_TO_EDGE);
+/* read the real colors from the page, so the rings and the list always match */
+var one=d.createElement('canvas');one.width=one.height=1;var oc=one.getContext('2d',{willReadFrequently:true});function rgb(s){oc.fillStyle=s;oc.fillRect(0,0,1,1);var a=oc.getImageData(0,0,1,1).data;return[a[0]/255,a[1]/255,a[2]/255]}
+var CB=[],CK=[];li.forEach(function(l){var c=getComputedStyle(l);CB=CB.concat(rgb(c.backgroundColor));CK=CK.concat(rgb(c.color))});G.uniform3fv(U.C,CB);G.uniform3fv(U.K,CK);G.uniform3fv(U.ink,rgb(getComputedStyle($('.stage')).backgroundColor));
+var mc=d.createElement('canvas'),m=mc.getContext('2d'),names=li.map(function(l){return l.firstChild.nodeValue}),crops=li.map(function(l){return l.lastChild.textContent});
+function size(){if(!G)return;X=vw.clientWidth;Y=vw.clientHeight;var small=innerWidth<=600,dp=Math.min(W.devicePixelRatio||1,innerWidth<=820?1.5:2),cs=getComputedStyle(li[0]),F=parseFloat(cs.fontSize);cv.width=Math.round(X*dp);cv.height=Math.round(Y*dp);
+ g.pad=parseFloat(cs.paddingLeft);g.F=F;g.r0=Math.min(small?X*.405:Math.min(X*.21,Y*.32),260);g.h0=Math.max(small?25:30,(Math.hypot(X,Y)/2-g.r0)/(small?15:16));g.h1=Y/16;g.f0=small?.92:Math.min(1,g.h0*.62/F);hub.style.setProperty('--d',g.r0*2+'px');
+ var f='700 '+F+'px Mona, Arial',f2='500 '+F+'px Mona, Arial',LS=-.025*F;function wide(s,ft){m.font=ft;var w=0;if('letterSpacing' in m){m.letterSpacing=LS+'px';return m.measureText(s).width}return m.measureText(s).width}
+ g.w=names.map(function(s){return wide(s,f)});g.c=small?names.map(function(){return 0}):crops.map(function(s){return wide(s,f2)});var aw=Math.ceil(Math.max.apply(0,g.w.map(function(w,i){return w+g.c[i]+20}))),ah=Math.ceil(F*1.4);g.aw=aw;
+ mc.width=aw*dp;mc.height=ah*16*dp;m.setTransform(dp,0,0,dp,0,0);m.fillStyle='black';m.fillRect(0,0,aw,ah*16);m.fillStyle='white';m.textBaseline='alphabetic';if('letterSpacing' in m)m.letterSpacing=LS+'px';
+ m.font=f;var mt=m.measureText('Hx'),asc=mt.fontBoundingBoxAscent,dsc=mt.fontBoundingBoxDescent;names.forEach(function(s,i){var y=ah*i+(ah+asc-dsc)/2;m.font=f;m.fillText(s,0,y);if(!small){m.font=f2;m.fillText(crops[i],aw-g.c[i]-2,y)}});
+ G.texImage2D(G.TEXTURE_2D,0,G.RGB,G.RGB,G.UNSIGNED_BYTE,mc);G.generateMipmap(G.TEXTURE_2D);
+ g.n=g.w.map(function(w,i){return Math.max(1,Math.floor(6.283*(g.r0+(15-i+.5)*g.h0)/(w*g.f0+F*1.3)))});
+ G.viewport(0,0,cv.width,cv.height);G.uniform2f(U.R,cv.width,cv.height);G.uniform1f(U.px,dp);G.uniform1f(U.W,X);G.uniform1f(U.tw,g.pad);G.uniform1fv(U.ws,g.w);G.uniform1fv(U.cw,g.c);G.uniform1fv(U.nn,g.n);G.uniform2f(U.at,aw,ah);ok=true;ask()}
+function cl(v){return v<0?0:v>1?1:v}function io(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
+function paint(){run=0;if(!G||!ok)return;var p=st.p,done=p>=.9;cv.style.visibility=done?'hidden':'visible';
+ var e=io(cl((p-.24)/.58)),line=io(cl((p-.02)/.5)),k=Math.pow(1-e,2.1),rb=Math.min(g.r0/Math.max(k,1e-7),3e5),yb=(Y/2-g.r0)*(1-e)+Y*e,th=g.h0+(g.h1-g.h0)*e,fs=g.f0+(1-g.f0)*e,cy=yb+rb-Y/2;if(e>=1)rb=3e6;
+ hub.style.transform='translate3d(0,'+Math.min(cy,Y*1.2).toFixed(1)+'px,0)';hub.style.visibility=cy>Y?'hidden':'visible';if(done)return;
+ var ph=[];for(var i=0;i<16;i++){var rm=rb+(15-i+.5)*th,sp=((i%2?1:-1)*(1.1+((i*7)%5)*.34)*(1-line)*1.5+(i%2?-1:1)*(1-st.i)*1.6),edge=(-X/2+g.pad+g.w[i]*fs/2)/rm;ph.push(sp*(1-e)+edge*io(cl((p-.3)/.45)))}
+ G.uniform1f(U.e,e);G.uniform1f(U.rb,rb);G.uniform1f(U.yb,yb);G.uniform1f(U.th,th);G.uniform1f(U.fs,fs);G.uniform1f(U.sheen,-1.2+st.i*2.4+p*14);G.uniform1fv(U.ph,ph);G.drawArrays(G.TRIANGLES,0,3)}
+function ask(){if(!run&&seen&&!d.hidden)run=requestAnimationFrame(paint)}
+cv.addEventListener('webglcontextlost',still);
+new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting;ask()}).observe(vw);d.addEventListener('visibilitychange',ask);
+size();d.fonts.load('700 20px Mona','A').then(function(){size()});
+d.addEventListener('DOMContentLoaded',function(){if(!W.gsap||!W.ScrollTrigger){still();return}
+gsap.registerPlugin(ScrollTrigger);ScrollTrigger.config({ignoreMobileResize:true});
+gsap.to(st,{i:1,duration:2.4,ease:'power3.out',onUpdate:ask});
+gsap.to(st,{p:1,ease:'none',onUpdate:ask,scrollTrigger:{trigger:'.ride',start:'top top',end:'bottom bottom',scrub:.4}});
+var wx=X;addEventListener('resize',function(){if(vw.clientWidth!==wx||Math.abs(vw.clientHeight-Y)>4){wx=vw.clientWidth;size()}});d.fonts.ready.then(function(){size();ScrollTrigger.refresh()})});
+})();
+</script>
+</body>
+</html>
